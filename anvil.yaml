@@ -1,0 +1,409 @@
+allow_embedding: false
+correct_dependency_ids: {dep_0qsu4i49c0sddc: C6ZZPAPN4YYF5NVJ}
+db_schema:
+  ativos:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: tag
+      type: string
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: nome_operacional
+      type: string
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: tipo
+      type: string
+    - admin_ui: {order: 3, width: 200}
+      client_hidden: false
+      name: unidade
+      target: unidades
+      type: link_single
+    - admin_ui: {order: 4, width: 200}
+      client_hidden: false
+      name: fabricante
+      type: string
+    - admin_ui: {order: 6, width: 200}
+      client_hidden: false
+      name: data_proxima_insp
+      type: date
+    - admin_ui: {order: 7, width: 200}
+      client_hidden: false
+      name: pdf_prontuario
+      type: media
+    - admin_ui: {order: 8, width: 200}
+      client_hidden: false
+      name: status_prontuario
+      type: string
+    - admin_ui: {order: 9, width: 200}
+      client_hidden: false
+      name: ano_prontuario
+      type: number
+    - admin_ui: {order: 6.5, width: 200}
+      client_hidden: false
+      name: data_ultima_insp
+      type: date
+    server: full
+    title: ativos
+  clientes:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: razao_social
+      type: string
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: cnpj
+      type: string
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: plano
+      type: string
+    - admin_ui: {order: 3, width: 200}
+      client_hidden: false
+      name: admin_user
+      type: string
+    server: full
+    title: clientes
+  dispositivos_seguranca:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: ativo
+      target: ativos
+      type: link_single
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: tag_instrumento
+      type: string
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: num_serie
+      type: string
+    - admin_ui: {order: 3, width: 200}
+      client_hidden: false
+      name: data_calibracao
+      type: date
+    - admin_ui: {order: 4, width: 200}
+      client_hidden: false
+      name: prazo_calibracao
+      type: date
+    - admin_ui: {order: 5, width: 200}
+      client_hidden: false
+      name: certificado_pdf
+      type: media
+    - admin_ui: {order: 6, width: 200}
+      client_hidden: false
+      name: status
+      type: string
+    - admin_ui: {order: 7, width: 200}
+      client_hidden: false
+      name: tipo
+      type: string
+    - admin_ui: {order: 8, width: 200}
+      client_hidden: false
+      name: ano_fabricacao
+      type: number
+    - admin_ui: {order: 10, width: 200}
+      client_hidden: false
+      name: motivo_troca
+      type: string
+    - admin_ui: {order: 9, width: 200}
+      client_hidden: false
+      name: data_substituicao
+      type: date
+    server: full
+    title: dispositivos_seguranca
+  fluidos_referencia:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: nome_fluido
+      type: string
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: grupo_nr13
+      type: string
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: comentario
+      type: string
+    server: full
+    title: fluidos_referencia
+  historico_inspecoes:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: ativo
+      target: ativos
+      type: link_single
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: data_inspecao
+      type: date
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: tipo_inspecao
+      type: string
+    - admin_ui: {order: 3, width: 200}
+      client_hidden: false
+      name: escopo
+      type: string
+    - admin_ui: {order: 4, width: 200}
+      client_hidden: false
+      name: parecer_conclusivo
+      type: bool
+    - admin_ui: {order: 5, width: 200}
+      client_hidden: false
+      name: pdf_relatorio
+      type: media
+    - admin_ui: {order: 6, width: 200}
+      client_hidden: false
+      name: pdf_art
+      type: media
+    - admin_ui: {order: 7, width: 200}
+      client_hidden: false
+      name: num_art
+      type: string
+    server: full
+    title: historico_inspecoes
+  specs_caldeiras:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: ativo
+      target: ativos
+      type: link_single
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: cap_vapor
+      type: number
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: sup_aquecimento
+      type: number
+    - admin_ui: {order: 3, width: 200}
+      client_hidden: false
+      name: combustivel
+      type: string
+    - admin_ui: {order: 4, width: 200}
+      client_hidden: false
+      name: ano_fabricacao
+      type: number
+    - admin_ui: {order: 5, width: 200}
+      client_hidden: false
+      name: codigo_construcao
+      type: string
+    - admin_ui: {order: 6, width: 200}
+      client_hidden: false
+      name: ano_edicao_codigo
+      type: number
+    server: full
+    title: specs_caldeiras
+  specs_tanques:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: ativo
+      target: ativos
+      type: link_single
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: diametro_ext
+      type: number
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: volume_nominal
+      type: number
+    - admin_ui: {order: 3, width: 200}
+      client_hidden: false
+      name: ano_fabricacao
+      type: number
+    - admin_ui: {order: 4, width: 200}
+      client_hidden: false
+      name: codigo_construcao
+      type: string
+    - admin_ui: {order: 5, width: 200}
+      client_hidden: false
+      name: ano_edicao_codigo
+      type: number
+    - admin_ui: {order: 6, width: 200}
+      client_hidden: false
+      name: pdf_plano_inspecao
+      type: media
+    server: full
+    title: specs_tanques
+  specs_tubulacoes:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: ativo
+      target: ativos
+      type: link_single
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: extensao
+      type: number
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: grupo_fluido
+      type: string
+    - admin_ui: {order: 3, width: 200}
+      client_hidden: false
+      name: fluido_tub
+      type: string
+    - admin_ui: {order: 4, width: 200}
+      client_hidden: false
+      name: ano_fabricacao
+      type: number
+    - admin_ui: {order: 5, width: 200}
+      client_hidden: false
+      name: codigo_construcao
+      type: string
+    - admin_ui: {order: 6, width: 200}
+      client_hidden: false
+      name: ano_edicao_codigo
+      type: number
+    - admin_ui: {order: 7, width: 200}
+      client_hidden: false
+      name: diametro_nominal
+      type: string
+    - admin_ui: {order: 8, width: 200}
+      client_hidden: false
+      name: pmta
+      type: number
+    - admin_ui: {order: 9, width: 200}
+      client_hidden: false
+      name: pressao_operacao
+      type: number
+    - admin_ui: {order: 10, width: 200}
+      client_hidden: false
+      name: temp_projeto
+      type: number
+    - admin_ui: {order: 11, width: 200}
+      client_hidden: false
+      name: espessura_minima
+      type: number
+    - admin_ui: {order: 0.5, width: 200}
+      client_hidden: false
+      name: ativos_conectados
+      target: ativos
+      type: link_multiple
+    - admin_ui: {order: 12, width: 200}
+      client_hidden: false
+      name: pdf_pid
+      type: media
+    - admin_ui: {order: 13, width: 200}
+      client_hidden: false
+      name: pdf_plano_insp
+      type: media
+    server: full
+    title: specs_tubulacoes
+  specs_vasos:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: ativo
+      target: ativos
+      type: link_single
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: pmta
+      type: number
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: volume
+      type: number
+    - admin_ui: {order: 3, width: 200}
+      client_hidden: false
+      name: fluido_vaso
+      type: string
+    - admin_ui: {order: 4, width: 200}
+      client_hidden: false
+      name: categoria
+      type: string
+    - admin_ui: {order: 5, width: 200}
+      client_hidden: false
+      name: ano_fabricacao
+      type: number
+    - admin_ui: {order: 6, width: 200}
+      client_hidden: false
+      name: codigo_construcao
+      type: string
+    - admin_ui: {order: 7, width: 200}
+      client_hidden: false
+      name: ano_edicao_codigo
+      type: number
+    server: full
+    title: specs_vasos
+  unidades:
+    client: full
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      client_hidden: false
+      name: cliente
+      target: clientes
+      type: link_single
+    - admin_ui: {order: 1, width: 200}
+      client_hidden: false
+      name: nome_unidade
+      type: string
+    - admin_ui: {order: 2, width: 200}
+      client_hidden: false
+      name: endereco_unidade
+      type: string
+    - admin_ui: {order: 3, width: 200}
+      client_hidden: false
+      name: lat_long
+      type: string
+    - admin_ui: {order: 4, width: 200}
+      client_hidden: false
+      name: cidade
+      type: string
+    - admin_ui: {order: 5, width: 200}
+      client_hidden: false
+      name: estado
+      type: string
+    - admin_ui: {order: 6, width: 200}
+      client_hidden: false
+      name: cep
+      type: string
+    - admin_ui: {order: 7, width: 200}
+      client_hidden: false
+      name: telefone
+      type: string
+    server: full
+    title: unidades
+dependencies:
+- dep_id: dep_0qsu4i49c0sddc
+  resolution_hints: {app_id: C6ZZPAPN4YYF5NVJ, name: Anvil Extras, package_name: anvil_extras}
+  version: {version_tag: v3.6.2}
+metadata: {logo_img: 'asset:Webapp logo 512x512.png', title: GNR-13 - Gestão de Conformidade NR-13}
+name: Clone of GNR13
+package_name: GNR13
+runtime_options:
+  client_version: '3'
+  legacy_features: {__dict__: true, bootstrap3: true, class_names: true, root_container: true}
+  server_spec: {base: python310-standard}
+  server_spec_disabled: {base: python310-standard, requirements: ''}
+  server_version: python3-sandbox
+  version: 3
+services:
+- client_config: {}
+  server_config: {}
+  source: /runtime/services/tables.yml
+- client_config: {}
+  server_config: {}
+  source: /runtime/services/google.yml
+startup: {module: NavegacaoPrincipal, type: form}
+startup_form: null

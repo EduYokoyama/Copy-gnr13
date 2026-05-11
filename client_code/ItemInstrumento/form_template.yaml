@@ -1,0 +1,76 @@
+components:
+- components:
+  - components:
+    - event_bindings: {}
+      layout_properties: {}
+      name: txt_tag_inst
+      properties: {placeholder: '"Tag"'}
+      type: TextBox
+    - layout_properties: {}
+      name: txt_serie_inst
+      properties: {placeholder: '"Nº Série"'}
+      type: TextBox
+    - layout_properties: {}
+      name: txt_ano_fab_inst
+      properties: {placeholder: ano de fabricação}
+      type: TextBox
+    layout_properties: {grid_position: 'WQZEVV,XXOIUO'}
+    name: flow_panel_2
+    properties: {}
+    type: FlowPanel
+  - layout_properties: {grid_position: 'JNQJYU,SRLNSH'}
+    name: label_1
+    properties: {text: Tipo de instrumento}
+    type: Label
+  - components:
+    - event_bindings: {change: txt_tipo_manual_change}
+      layout_properties: {}
+      name: txt_tipo_manual
+      properties: {placeholder: entrada manual do tipo}
+      type: TextBox
+    - event_bindings: {change: drp_tipo_inst_change}
+      layout_properties: {}
+      name: drp_tipo_inst
+      properties: {}
+      type: DropDown
+    layout_properties: {grid_position: 'JBVTXF,CVKTVZ'}
+    name: flow_panel_1
+    properties: {}
+    type: FlowPanel
+  - layout_properties: {grid_position: 'CYOZJY,RIXLAN'}
+    name: label_2
+    properties: {bold: false, text: Última calibração e próxima calibração}
+    type: Label
+  - components:
+    - layout_properties: {}
+      name: dt_calib_inst
+      properties: {placeholder: Calibrado DD/MM/YYYY}
+      type: DatePicker
+    - layout_properties: {}
+      name: dt_prazo_inst
+      properties: {placeholder: Vencimento DD/MM/YYYY}
+      type: DatePicker
+    layout_properties: {grid_position: 'JSRSNM,FOZZQE'}
+    name: flow_panel_4
+    properties: {}
+    type: FlowPanel
+  - components:
+    - layout_properties: {}
+      name: file_cert_inst
+      properties: {text: PDF Certificado}
+      type: FileLoader
+    - event_bindings: {click: btn_remover_click}
+      layout_properties: {}
+      name: btn_remover
+      properties: {icon: 'fa:trash', text: Apagar}
+      type: Button
+    layout_properties: {grid_position: 'GVLBHR,GOMXEP'}
+    name: flow_panel_3
+    properties: {}
+    type: FlowPanel
+  layout_properties: {grid_position: 'MTRHLD,TQHYKX'}
+  name: column_panel_1
+  properties: {visible: true}
+  type: ColumnPanel
+container: {type: ColumnPanel}
+is_package: true
